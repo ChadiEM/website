@@ -1,6 +1,12 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:base", ":automergeLinters", ":automergeTesters", "schedule:daily", "group:stylelint"],
+  "extends": [
+    "config:recommended",
+    ":automergeLinters",
+    ":automergeTesters",
+    "schedule:daily",
+    "group:stylelint"
+  ],
   "labels": ["dependencies"],
   "updateNotScheduled": false,
   "lockFileMaintenance": {
